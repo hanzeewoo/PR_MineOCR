@@ -1,0 +1,79 @@
+# Python
+**/__pycache__/
+**/*.py[cod]
+
+# Virtual environments
+**/.venv/
+**/venv/
+
+# Secrets
+**/.env
+!**/.env.example
+
+# Data / generated files
+**/data/
+**/models/
+**/outputs/
+**/workspace/
+**/logs/
+
+# Model/checkpoint files
+**/*.pt
+**/*.pth
+**/*.ckpt
+**/*.safetensors
+**/*.bin
+
+# IDE / OS
+**/.vscode/
+**/.DS_Store
+**/Thumbs.db
+# =========================
+# Python
+# =========================
+**/__pycache__/
+**/*.py[cod]
+
+# =========================
+# Virtual environments
+# =========================
+**/.venv/
+**/venv/
+
+# =========================
+# Secrets
+# =========================
+**/.env
+!**/.env.example
+
+# =========================
+# Data
+# =========================
+**/data/
+
+# =========================
+# Models / checkpoints
+# =========================
+**/models/
+
+# =========================
+# Generated results
+# =========================
+**/outputs/
+**/workspace/
+**/logs/
+
+# =========================
+# Backup / temporary
+# =========================
+**/*.bak
+**/*.tmp
+**/*~
+**/*.before_*
+
+# =========================
+# IDE / OS
+# =========================
+**/.vscode/
+**/.DS_Store
+**/Thumbs.db

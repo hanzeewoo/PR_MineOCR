@@ -1,0 +1,7 @@
+-r requirements-core.txt
+# PyTorch/PyG는 시스템 CUDA에 맞는 wheel을 설치해야 합니다.
+# 먼저 https://pytorch.org 의 명령으로 torch를 설치한 다음 아래를 설치하십시오.
+torch-geometric>=2.7
+peft>=0.12
+trl>=0.15,<1
+bitsandbytes>=0.43

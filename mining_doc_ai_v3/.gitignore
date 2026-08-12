@@ -1,0 +1,28 @@
+# Python
+**/__pycache__/
+**/*.py[cod]
+
+# Virtual environments
+**/.venv/
+**/venv/
+
+# Secrets
+**/.env
+!**/.env.example
+
+# Data / artifacts
+**/data/
+**/models/
+**/outputs/
+**/workspace/
+**/logs/
+
+# Model weights
+**/*.pt
+**/*.pth
+**/*.ckpt
+**/*.safetensors
+
+# OS / IDE
+**/.DS_Store
+**/Thumbs.db

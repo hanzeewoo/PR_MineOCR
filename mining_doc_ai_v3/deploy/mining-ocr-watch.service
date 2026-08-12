@@ -1,0 +1,16 @@
+[Unit]
+Description=Mining Document AI Scan Folder Watcher
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=hansh4381
+WorkingDirectory=/home/hansh4381/바탕화면/__PR_MineOCR_GNNLLM/mining_doc_ai_v3
+EnvironmentFile=/home/hansh4381/바탕화면/__PR_MineOCR_GNNLLM/mining_doc_ai_v3/.env
+ExecStart=/home/hansh4381/venvs/proj/bin/.venv/.venv/bin/python scripts/08_watch_scan_folder.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
